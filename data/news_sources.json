@@ -1,0 +1,20 @@
+{
+    "sources": [
+        {
+            "name": "BBC News",
+            "url": "https://newsapi.org/v2/top-headlines?sources=bbc-news&apiKey=your_newsapi_api_key"
+        },
+        {
+            "name": "CNN",
+            "url": "https://newsapi.org/v2/top-headlines?sources=cnn&apiKey=your_newsapi_api_key"
+        },
+        {
+            "name": "TechCrunch",
+            "url": "https://newsapi.org/v2/top-headlines?sources=techcrunch&apiKey=your_newsapi_api_key"
+        },
+        {
+            "name": "The Verge",
+            "url": "https://newsapi.org/v2/top-headlines?sources=the-verge&apiKey=your_newsapi_api_key"
+        }
+    ]
+}

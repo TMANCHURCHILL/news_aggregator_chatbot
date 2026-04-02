@@ -1,0 +1,147 @@
+2026-04-02 06:59:30,678 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2026-04-02 06:59:30,678 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 06:59:30,682 - INFO -  * Restarting with stat
+2026-04-02 06:59:34,736 - WARNING -  * Debugger is active!
+2026-04-02 06:59:34,741 - INFO -  * Debugger PIN: 600-318-650
+2026-04-02 07:09:06,705 - INFO - 127.0.0.1 - - [02/Apr/2026 07:09:06] "GET / HTTP/1.1" 200 -
+2026-04-02 07:09:08,202 - INFO - 127.0.0.1 - - [02/Apr/2026 07:09:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-02 07:09:24,637 - INFO - User Input: latest news
+2026-04-02 07:09:27,925 - INFO - Bot Response: No news available for general at the moment....
+2026-04-02 07:09:27,926 - INFO - 127.0.0.1 - - [02/Apr/2026 07:09:27] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:09:36,933 - INFO - User Input: technology news
+2026-04-02 07:09:38,250 - INFO - Bot Response: No news available for technology at the moment....
+2026-04-02 07:09:38,250 - INFO - 127.0.0.1 - - [02/Apr/2026 07:09:38] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:09:46,908 - INFO - User Input: business news
+2026-04-02 07:09:50,690 - INFO - Bot Response: No news available for business at the moment....
+2026-04-02 07:09:50,691 - INFO - 127.0.0.1 - - [02/Apr/2026 07:09:50] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:09:58,406 - INFO - User Input: sports news
+2026-04-02 07:10:00,699 - INFO - Bot Response: No news available for sports at the moment....
+2026-04-02 07:10:00,700 - INFO - 127.0.0.1 - - [02/Apr/2026 07:10:00] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:10:12,326 - INFO - User Input: entertainment news
+2026-04-02 07:10:13,580 - INFO - Bot Response: No news available for entertainment at the moment....
+2026-04-02 07:10:13,581 - INFO - 127.0.0.1 - - [02/Apr/2026 07:10:13] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:10:20,751 - INFO - User Input: help
+2026-04-02 07:10:20,752 - INFO - Bot Response: \U0001f916 **News Aggregator Chatbot Help**
+
+Available commands:
+• `news` or `latest news` - Get latest news
+• `technology news` - Get technology news
+• `business news` - Get business news
+• `sports news` - Ge...
+2026-04-02 07:10:20,752 - INFO - 127.0.0.1 - - [02/Apr/2026 07:10:20] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:10:28,238 - INFO - User Input: news
+2026-04-02 07:10:29,668 - INFO - Bot Response: No news available for general at the moment....
+2026-04-02 07:10:29,669 - INFO - 127.0.0.1 - - [02/Apr/2026 07:10:29] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:27:21,728 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2026-04-02 07:27:21,728 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 07:27:21,733 - INFO -  * Restarting with stat
+2026-04-02 07:27:25,724 - WARNING -  * Debugger is active!
+2026-04-02 07:27:25,731 - INFO -  * Debugger PIN: 600-318-650
+2026-04-02 07:27:30,113 - INFO - 127.0.0.1 - - [02/Apr/2026 07:27:30] "GET / HTTP/1.1" 200 -
+2026-04-02 07:27:40,341 - INFO - User Input: latest news
+2026-04-02 07:27:41,989 - INFO - Bot Response: No news available for general at the moment....
+2026-04-02 07:27:41,990 - INFO - 127.0.0.1 - - [02/Apr/2026 07:27:41] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:28:12,639 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2026-04-02 07:28:12,640 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 07:28:12,642 - INFO -  * Restarting with stat
+2026-04-02 07:28:16,616 - WARNING -  * Debugger is active!
+2026-04-02 07:28:16,624 - INFO -  * Debugger PIN: 600-318-650
+2026-04-02 07:28:33,814 - INFO - 127.0.0.1 - - [02/Apr/2026 07:28:33] "GET / HTTP/1.1" 200 -
+2026-04-02 07:28:46,276 - INFO - User Input: sports news
+2026-04-02 07:28:47,754 - INFO - Bot Response: No news available for sports at the moment....
+2026-04-02 07:28:47,755 - INFO - 127.0.0.1 - - [02/Apr/2026 07:28:47] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:29:11,553 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2026-04-02 07:29:11,553 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 07:29:11,556 - INFO -  * Restarting with stat
+2026-04-02 07:29:15,507 - WARNING -  * Debugger is active!
+2026-04-02 07:29:15,513 - INFO -  * Debugger PIN: 600-318-650
+2026-04-02 07:29:16,749 - INFO - 127.0.0.1 - - [02/Apr/2026 07:29:16] "GET / HTTP/1.1" 200 -
+2026-04-02 07:29:23,802 - INFO - User Input: latest news
+2026-04-02 07:29:25,225 - INFO - Bot Response: No news available for general at the moment....
+2026-04-02 07:29:25,226 - INFO - 127.0.0.1 - - [02/Apr/2026 07:29:25] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:35:35,931 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.14.0.2:5000
+2026-04-02 07:35:35,931 - INFO - [33mPress CTRL+C to quit[0m
+2026-04-02 07:35:35,933 - INFO -  * Restarting with stat
+2026-04-02 07:35:36,509 - WARNING -  * Debugger is active!
+2026-04-02 07:35:36,514 - INFO -  * Debugger PIN: 600-318-650
+2026-04-02 07:35:36,561 - INFO - 127.0.0.1 - - [02/Apr/2026 07:35:36] "GET / HTTP/1.1" 200 -
+2026-04-02 07:35:45,536 - INFO - User Input: latest news
+2026-04-02 07:35:45,537 - INFO - Bot Response: \U0001f4f0 **LATEST HEADLINES NEWS** \U0001f4f0
+
+\U0001f4c5 April 02, 2026 at 07:35 AM
+
+\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+
+**1. Global Climate Summit Reaches Historic Agreement**
+   \U0001f4cd Source: World News Network
+   \U0001f4dd Worl...
+2026-04-02 07:35:45,538 - INFO - 127.0.0.1 - - [02/Apr/2026 07:35:45] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:35:56,864 - INFO - User Input: technology news
+2026-04-02 07:35:56,866 - INFO - Bot Response: \U0001f4f0 **TECHNOLOGY NEWS** \U0001f4f0
+
+\U0001f4c5 April 02, 2026 at 07:35 AM
+
+\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+
+**1. Apple Unveils Revolutionary AI-Powered iPhone**
+   \U0001f4cd Source: TechCrunch
+   \U0001f4dd The new iPhone featur...
+2026-04-02 07:35:56,866 - INFO - 127.0.0.1 - - [02/Apr/2026 07:35:56] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:36:19,831 - INFO - User Input: business news
+2026-04-02 07:36:19,831 - INFO - Bot Response: \U0001f4f0 **BUSINESS NEWS** \U0001f4f0
+
+\U0001f4c5 April 02, 2026 at 07:36 AM
+
+\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+
+**1. Stock Markets Hit Record Highs**
+   \U0001f4cd Source: Financial Times
+   \U0001f4dd S&P 500 and Nasdaq reach all-time...
+2026-04-02 07:36:19,832 - INFO - 127.0.0.1 - - [02/Apr/2026 07:36:19] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:36:33,137 - INFO - User Input: sports news
+2026-04-02 07:36:33,138 - INFO - Bot Response: \U0001f4f0 **SPORTS NEWS** \U0001f4f0
+
+\U0001f4c5 April 02, 2026 at 07:36 AM
+
+\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+
+**1. Champions League Quarterfinal Draw Revealed**
+   \U0001f4cd Source: ESPN
+   \U0001f4dd Real Madrid to face Manchester Ci...
+2026-04-02 07:36:33,138 - INFO - 127.0.0.1 - - [02/Apr/2026 07:36:33] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:36:56,634 - INFO - User Input: entertainment news
+2026-04-02 07:36:56,635 - INFO - Bot Response: \U0001f4f0 **ENTERTAINMENT NEWS** \U0001f4f0
+
+\U0001f4c5 April 02, 2026 at 07:36 AM
+
+\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500
+
+**1. Oscar Nominations Announced**
+   \U0001f4cd Source: Variety
+   \U0001f4dd Oppenheimer leads with 13 nominations, ...
+2026-04-02 07:36:56,636 - INFO - 127.0.0.1 - - [02/Apr/2026 07:36:56] "POST /chat HTTP/1.1" 200 -
+2026-04-02 07:37:06,593 - INFO - User Input: help
+2026-04-02 07:37:06,594 - INFO - Bot Response: \U0001f916 **News Aggregator Chatbot - Help**
+
+Here are the commands you can use:
+
+\U0001f4f0 **Get News by Category:**
+• `latest news` or `news` - Get general news
+• `technology news` or `tech news` - Technology news
+...
+2026-04-02 07:37:06,594 - INFO - 127.0.0.1 - - [02/Apr/2026 07:37:06] "POST /chat HTTP/1.1" 200 -

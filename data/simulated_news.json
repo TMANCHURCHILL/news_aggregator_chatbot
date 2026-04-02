@@ -1,0 +1,120 @@
+{
+    "general": [
+        {
+            "title": "Global Climate Summit Reaches Historic Agreement",
+            "source": "World News Network",
+            "description": "World leaders have reached a landmark agreement to reduce carbon emissions by 50% by 2030. The deal includes commitments from major economies and developing nations alike.",
+            "content": "In a historic moment for global climate action, leaders from nearly 200 countries have agreed to unprecedented emissions reduction targets. The agreement, reached after marathon negotiations, sets ambitious goals for renewable energy adoption and fossil fuel phase-out. Environmental groups have praised the deal while calling for even stronger measures.",
+            "url": "https://example.com/climate-summit",
+            "publishedAt": "2024-01-15T10:30:00Z",
+            "category": "general"
+        },
+        {
+            "title": "Breakthrough in Quantum Computing Announced",
+            "source": "Tech Times",
+            "description": "Scientists have achieved a major breakthrough in quantum computing, potentially revolutionizing fields from medicine to artificial intelligence.",
+            "content": "Researchers at the Quantum Computing Institute have successfully demonstrated a 100-qubit quantum processor that maintains coherence for unprecedented durations. This breakthrough could accelerate drug discovery, optimize supply chains, and solve complex problems that are impossible for classical computers.",
+            "url": "https://example.com/quantum-computing",
+            "publishedAt": "2024-01-14T15:45:00Z",
+            "category": "general"
+        },
+        {
+            "title": "New Study Reveals Health Benefits of Mediterranean Diet",
+            "source": "Health Daily",
+            "description": "Long-term study confirms that Mediterranean diet significantly reduces risk of heart disease and improves cognitive function in older adults.",
+            "content": "A 10-year study involving 25,000 participants has found that adherence to the Mediterranean diet reduces cardiovascular events by 40% and slows cognitive decline by 30%. The diet emphasizes olive oil, nuts, fish, and fresh produce while limiting red meat and processed foods.",
+            "url": "https://example.com/mediterranean-diet",
+            "publishedAt": "2024-01-13T09:15:00Z",
+            "category": "general"
+        }
+    ],
+    "technology": [
+        {
+            "title": "Apple Unveils Revolutionary AI-Powered iPhone",
+            "source": "TechCrunch",
+            "description": "The new iPhone features on-device AI processing, 48MP camera, and all-day battery life.",
+            "content": "Apple has announced its most advanced iPhone yet, featuring a custom AI chip that enables real-time language translation, advanced photo editing, and predictive text capabilities. The device also boasts a 48MP camera system and battery life that lasts up to 28 hours.",
+            "url": "https://example.com/new-iphone",
+            "publishedAt": "2024-01-15T08:00:00Z",
+            "category": "technology"
+        },
+        {
+            "title": "Google Releases Gemini AI Model",
+            "source": "The Verge",
+            "description": "Google's most capable AI model Gemini outperforms GPT-4 on multiple benchmarks.",
+            "content": "Google has released Gemini, its most advanced AI model to date. The multimodal system can understand and generate text, images, audio, and video. Early benchmarks show Gemini outperforming GPT-4 on 30 out of 32 academic tests.",
+            "url": "https://example.com/google-gemini",
+            "publishedAt": "2024-01-14T14:20:00Z",
+            "category": "technology"
+        },
+        {
+            "title": "Tesla's Optimus Robot Begins Factory Trials",
+            "source": "Wired",
+            "description": "Tesla's humanoid robot is now performing simple tasks at Gigafactory Texas.",
+            "content": "Elon Musk announced that Tesla's Optimus robot has begun trial operations at the company's Texas factory. The humanoid robot can perform repetitive assembly tasks and is expected to enter full production by 2025.",
+            "url": "https://example.com/tesla-optimus",
+            "publishedAt": "2024-01-13T11:00:00Z",
+            "category": "technology"
+        }
+    ],
+    "business": [
+        {
+            "title": "Stock Markets Hit Record Highs",
+            "source": "Financial Times",
+            "description": "S&P 500 and Nasdaq reach all-time highs as tech stocks rally on AI optimism.",
+            "content": "US stock markets closed at record highs today, driven by strong earnings from technology companies and optimism about artificial intelligence. The S&P 500 gained 1.2%, while the Nasdaq Composite rose 1.8%. Investors are increasingly confident in a soft landing for the economy.",
+            "url": "https://example.com/markets-record",
+            "publishedAt": "2024-01-15T16:30:00Z",
+            "category": "business"
+        },
+        {
+            "title": "Federal Reserve Signals Rate Cuts in 2024",
+            "source": "Bloomberg",
+            "description": "Fed officials indicate three rate cuts possible this year as inflation cools.",
+            "content": "Federal Reserve officials have signaled that interest rate cuts are likely in 2024 as inflation continues to moderate. Minutes from the latest meeting showed policymakers are increasingly confident that price pressures are easing, with three quarter-point cuts projected.",
+            "url": "https://example.com/fed-rate-cuts",
+            "publishedAt": "2024-01-14T13:45:00Z",
+            "category": "business"
+        }
+    ],
+    "sports": [
+        {
+            "title": "Champions League Quarterfinal Draw Revealed",
+            "source": "ESPN",
+            "description": "Real Madrid to face Manchester City in blockbuster Champions League quarterfinal.",
+            "content": "The UEFA Champions League quarterfinal draw has set up several mouth-watering ties, including defending champions Real Madrid against Premier League winners Manchester City. Arsenal will face Bayern Munich, while Barcelona takes on Paris Saint-Germain.",
+            "url": "https://example.com/champions-league",
+            "publishedAt": "2024-01-15T12:00:00Z",
+            "category": "sports"
+        },
+        {
+            "title": "Super Bowl Sets New Viewership Record",
+            "source": "Sports Illustrated",
+            "description": "Over 120 million viewers tuned in for this year's Super Bowl, making it the most-watched telecast in history.",
+            "content": "This year's Super Bowl attracted a record-breaking 123.4 million viewers across all platforms, surpassing last year's record by 7%. The thrilling overtime finish and halftime performance contributed to the historic viewership numbers.",
+            "url": "https://example.com/super-bowl-record",
+            "publishedAt": "2024-01-14T09:30:00Z",
+            "category": "sports"
+        }
+    ],
+    "entertainment": [
+        {
+            "title": "Oscar Nominations Announced",
+            "source": "Variety",
+            "description": "Oppenheimer leads with 13 nominations, followed by Poor Things with 11.",
+            "content": "The 96th Academy Award nominations have been announced, with Christopher Nolan's 'Oppenheimer' leading the pack with 13 nods. 'Poor Things' received 11 nominations, while 'Killers of the Flower Moon' garnered 10. The ceremony will take place on March 10.",
+            "url": "https://example.com/oscar-nominations",
+            "publishedAt": "2024-01-15T05:45:00Z",
+            "category": "entertainment"
+        },
+        {
+            "title": "Taylor Swift Announces New Album",
+            "source": "Billboard",
+            "description": "Pop superstar reveals April release date for her 11th studio album.",
+            "content": "Taylor Swift has announced her 11th studio album, 'The Tortured Poets Department,' set for release on April 19. The announcement came during her acceptance speech at the Grammy Awards, where she won Best Pop Vocal Album.",
+            "url": "https://example.com/taylor-swift-album",
+            "publishedAt": "2024-01-14T20:15:00Z",
+            "category": "entertainment"
+        }
+    ]
+}
